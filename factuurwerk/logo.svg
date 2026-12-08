@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Factuurwerk app icon</title>
+  <desc id="desc">An orange stopwatch with an integrated black invoice document on a pale blue rounded square.</desc>
+  <!-- App tile -->
+  <rect x="12" y="12" width="488" height="488" rx="82" fill="#91DDF7"/>
+
+  <!-- Stopwatch button and crown -->
+  <rect x="218" y="68" width="76" height="29" rx="14.5" fill="#080A0D"/>
+  <path d="M354 151 L373 132" fill="none" stroke="#080A0D" stroke-width="19" stroke-linecap="round"/>
+
+  <!-- Clock body -->
+  <circle cx="256" cy="276" r="138" fill="#FF7417" stroke="#080A0D" stroke-width="19"/>
+
+  <!-- Invoice silhouette, cut into the lower face of the clock -->
+  <path d="M165 268 H261 L296 302 V397 C296 410 287 419 274 419 H164 C151 419 143 410 143 397 V290 C143 277 152 268 165 268 Z" fill="#080A0D"/>
+  <path d="M263 273 V300 H290" fill="none" stroke="#FF7417" stroke-width="7" stroke-linejoin="round"/>
+
+  <!-- Invoice lines -->
+  <path d="M174 319 H235 M174 343 H267 M174 367 H267" fill="none" stroke="#FF7417" stroke-width="10" stroke-linecap="round"/>
+
+  <!-- Clock hand -->
+  <path d="M250 276 L311 215" fill="none" stroke="#080A0D" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="250" cy="276" r="16" fill="#080A0D"/>
+</svg>
