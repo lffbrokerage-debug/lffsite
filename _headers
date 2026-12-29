@@ -1,0 +1,5 @@
+/sophyos-context
+  X-Robots-Tag: noindex, nofollow, noarchive
+
+/sophyos-context/*
+  X-Robots-Tag: noindex, nofollow, noarchive
