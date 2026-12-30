@@ -21,6 +21,40 @@
     @media(max-width:850px){.hero-card{grid-template-columns:1fr;padding:48px 7%;gap:10px}.hero-art{min-height:270px}.cat-frame{width:min(72%,360px)}.sticker{right:12%;bottom:0;width:105px;height:105px}.principle{grid-template-columns:1fr;gap:8px}.principle-quote{max-width:600px}.service-grid{grid-template-columns:1fr}.service{min-height:250px}.approach{grid-template-columns:1fr;gap:38px}.approach-art{min-height:310px}.closing-card{grid-template-columns:1fr}.closing-card:after{right:-70px}.footer-main{grid-template-columns:1fr}.footer-contact{justify-content:flex-start}.footer-legal{flex-direction:column}.navlinks{gap:20px}}
     @media(max-width:560px){.wrap{width:min(100% - 30px,1160px)}.nav{height:66px}.navlinks{display:none}.navcta{min-height:42px;padding:0 15px;font-size:13px}.brand{font-size:13px}.hero{padding:24px 0 48px}.hero-card{min-height:auto;padding:43px 25px 30px;border-radius:27px}.hero h1{font-size:clamp(3.25rem,16vw,5rem)}.hero-lede{font-size:16px}.hero-art{min-height:250px}.cat-frame{width:75%}.sticker{right:1%;width:92px;height:92px;font-size:12px}.marquee-inner{justify-content:flex-start;font-size:10px;gap:16px}.content{padding:78px 0!important}.section-head{margin-bottom:32px}.section-head h2,.approach-copy h2{font-size:2.9rem}.section-head p{font-size:16px}.principle-quote{font-size:29px}.principle-body{font-size:16px}.service{padding:24px;min-height:270px}.approach-art{min-height:270px}.closing{padding-bottom:78px}.closing-card{padding:43px 25px;border-radius:26px}.closing-card h2{font-size:3rem}.closing-card p{font-size:16px}.footer-contact{gap:14px 20px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+    .app-directory {
+      display: grid;
+      grid-template-columns: minmax(9rem, .65fr) minmax(0, 1.65fr);
+      gap: 2rem;
+      align-items: start;
+    }
+    .app-directory h2 {
+      margin: 0;
+      font: 600 clamp(2.5rem, 5vw, 4.4rem)/1.02 var(--display);
+      letter-spacing: -.065em;
+    }
+    .app-list { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
+    .app-list li { border-bottom: 1px solid var(--line); }
+    .app-list a {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      gap: .25rem 1rem;
+      padding: 1.15rem .35rem;
+      text-decoration: none;
+    }
+    .app-list strong { font: 600 1.4rem/1.2 var(--display); letter-spacing: -.04em; }
+    .app-list small { grid-column: 1; font: inherit; color: var(--muted); }
+    .app-list .arrow { grid-column: 2; grid-row: 1 / 3; color: #98374f; font-size: 1.4rem; }
+    .app-list a:hover strong, .app-list a:focus-visible strong { text-decoration: underline; text-underline-offset: .15em; }
+    .app-list a:focus-visible { outline: 2px solid #98374f; outline-offset: 3px; }
+    @media (max-width: 700px) {
+      .app-directory { grid-template-columns: 1fr; }
+      .nav, .navlinks { gap: 12px; }
+    }
+    @media (max-width: 560px) {
+      .navlinks { display: flex; margin-left: auto; }
+      .navlinks a:not([href="#apps"]) { display: none; }
+    }
   </style>
 </head>
 <body>
@@ -30,7 +64,7 @@
         <svg class="brandmark" viewBox="0 0 120 90" role="img" aria-label="Cat logo"><path d="M8 83C9 50 17 18 27 5c4-5 9-4 12 2l12 23c13-3 28-3 41 0L104 7c3-6 8-7 12-2 10 13 18 45 19 78H8Z" fill="#171315" transform="translate(-7 0) scale(.96 1)"/><ellipse cx="39" cy="55" rx="13" ry="17" fill="#fffaf8"/><ellipse cx="81" cy="55" rx="13" ry="17" fill="#fffaf8"/><ellipse cx="39" cy="55" rx="6" ry="10" fill="#171315"/><ellipse cx="81" cy="55" rx="6" ry="10" fill="#171315"/></svg>
         <span>LUCRETIO<br>FELIX FELIX</span>
       </a>
-      <nav class="navlinks" aria-label="Main navigation"><a href="#principle">The principle</a><a href="#work">What I do</a><a href="#approach">How I work</a></nav>
+      <nav class="navlinks" aria-label="Main navigation"><a href="#principle">The principle</a><a href="#work">What I do</a><a href="#approach">How I work</a><a href="#apps">Apps</a></nav>
       <a class="navcta" href="#contact">Start a conversation</a>
     </div>
   </header>
@@ -47,9 +81,21 @@
       <article class="service"><div><div class="service-top"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M2 20v-1a7 7 0 0 1 14 0v1M17 5a3 3 0 0 1 0 6m5 9v-1a7 7 0 0 0-4-6.3"/></svg></div><span class="service-mark">03</span></div><h3>Networks & communities</h3><p>Bring people together around shared purpose, create the conditions for trust, and turn a room full of potential into a community in motion.</p></div></article>
     </div></div></section>
     <section class="content" id="approach"><div class="wrap approach"><div class="approach-art" aria-hidden="true"><div class="orb">Insight<br>into action</div></div><div class="approach-copy"><p class="eyebrow">A simple way in</p><h2>Begin with a better question.</h2><p>Every engagement starts with the context around the challenge. Together, we make space to understand what is happening, what matters, and what a useful outcome looks like.</p><div class="steps"><div class="step"><span class="step-num">01</span><p><strong>Listen.</strong> Get clear on the situation, the people involved and what success means to you.</p></div><div class="step"><span class="step-num">02</span><p><strong>Make sense.</strong> Find the core question, surface assumptions and identify where new perspective could help.</p></div><div class="step"><span class="step-num">03</span><p><strong>Move.</strong> Choose a practical next step and learn from what happens next.</p></div></div></div></div></section>
+    <section class="content" id="apps" aria-labelledby="apps-heading">
+      <div class="wrap app-directory">
+        <h2 id="apps-heading">Apps</h2>
+        <ul class="app-list">
+          <li><a href="/eens/"><strong>EENS</strong><small>Agree on project hours with your client before invoicing through Factuurwerk.</small><span class="arrow" aria-hidden="true">→</span></a></li>
+          <li><a href="/factuurwerk/"><strong>Factuurwerk</strong><small>Create and share invoices from your phone.</small><span class="arrow" aria-hidden="true">→</span></a></li>
+          <li><a href="/houseedge/"><strong>HouseEdge</strong><small>Explore casino maths and keep track of a visit.</small><span class="arrow" aria-hidden="true">→</span></a></li>
+          <li><a href="/kitchy/"><strong>Kitchy</strong><small>Set kitchen timers, convert measures and save your own recipes.</small><span class="arrow" aria-hidden="true">→</span></a></li>
+          <li><a href="/rotterdam-plus/"><strong>Rotterdam+</strong><small>Find events, businesses and communities for LGBTQIA+ professionals and allies.</small><span class="arrow" aria-hidden="true">→</span></a></li>
+        </ul>
+      </div>
+    </section>
     <section class="closing" id="contact"><div class="wrap"><div class="closing-card"><div><p class="eyebrow" style="color:#ffabb8">A good conversation can change the shape of the problem.</p><h2>What are you trying to make possible?</h2><p>Tell me what you’re working through. We can start there, with curiosity and no need to have it all figured out.</p></div><a class="button button-pink" href="mailto:info@lucretiofelixfelix.com">info@lucretiofelixfelix.com</a></div></div></section>
   </main>
-  <footer><div class="wrap"><div class="footer-main"><div><div class="footer-brand">Lucretio Felix Felix B.V.</div><p class="footer-tag">Know yourself. Then make things happen.</p></div><div class="footer-contact"><a href="mailto:info@lucretiofelixfelix.com">info@lucretiofelixfelix.com</a><a href="tel:+31612022115">+31 6 1202 2115</a></div></div><div class="footer-legal"><p>Lucretio Felix Felix B.V. · Registered in Rotterdam · KVK 99532344 · VAT NL005252144B41</p><p><a href="/factuurwerk/">Factuurwerk app</a> · <a href="/factuurwerk/privacy">Privacy (app)</a> · © Lucretio Felix Felix B.V.</p></div></div></footer>
+  <footer><div class="wrap"><div class="footer-main"><div><div class="footer-brand">Lucretio Felix Felix B.V.</div><p class="footer-tag">Know yourself. Then make things happen.</p></div><div class="footer-contact"><a href="mailto:info@lucretiofelixfelix.com">info@lucretiofelixfelix.com</a><a href="tel:+31612022115">+31 6 1202 2115</a></div></div><div class="footer-legal"><p>Lucretio Felix Felix B.V. · Registered in Rotterdam · KVK 99532344 · VAT NL005252144B41</p><p><a href="#apps">All apps</a> · <a href="/factuurwerk/privacy">Factuurwerk privacy</a> · © Lucretio Felix Felix B.V.</p></div></div></footer>
 </body>
 </html>
 
